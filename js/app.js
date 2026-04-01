@@ -97,5 +97,3 @@ function saveEdit() {
 }
 editBtn.addEventListener("click", saveEdit)
 
-let name = "Javohir"
-let name = "Alibek"
